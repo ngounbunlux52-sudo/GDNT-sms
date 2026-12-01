@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+*.xlsx
+*.sql
+*.sqlite
+.env
+GDNT-SDMS-reference-files/
+GDNT-SDMS-reference-files.zip
+references/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/

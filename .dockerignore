@@ -1,0 +1,17 @@
+.git
+.env
+.venv
+__pycache__
+.pytest_cache
+frontend
+data
+GDNT-SDMS-reference-files
+GDNT-SDMS-reference-files.zip
+GDNT-UI-Redesign
+GDNT-UI-Redesign.zip
+fixtures
+scripts
+*.xlsx
+*.sql
+*.sqlite
+*.bat

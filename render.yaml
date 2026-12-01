@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: gdnt-sdms-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.prod.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: SDMS_TRUST_PROXY
+        value: "1"
+      - key: AUTH_USERNAME
+        value: admin
+      - key: AUTH_PASSWORD
+        sync: false
+      - key: AUTH_SECRET_KEY
+        generateValue: true
+      - key: SDMS_ALLOWED_ORIGINS
+        sync: false
+      - key: SDMS_ALLOWED_HOSTS
+        sync: false
